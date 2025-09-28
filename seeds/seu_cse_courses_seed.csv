@@ -1,0 +1,9 @@
+semester,course_code,title,type,credits,prerequisites
+1,CSE141,Computer Fundamentals,theory,3,
+1,ENG101,Basic Composition,theory,3,
+1,MAT141,Differential & Integral Calculus,theory,3,
+1,ACT141,Introduction to Accounting,theory,3,
+2,ENG102,Intermediate Composition,theory,3,ENG101
+2,PHY161,Physics – I,theory,3,
+2,CSE161,Programming Language I,theory,3,CSE141
+2,CSE162,Programming Language I Lab,lab,1,CSE141
